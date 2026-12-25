@@ -1,2 +1,1 @@
-# ytaudio
-personal binary to replace yt-dlp
+ytaudio is a rust binary to replace yt-dlp at a personal level with support to cookies and tv_downgraded,tv clients, this is by no means intended to replace whole functionality of yt-dlp but satisfies all the needs I have (for audio obviously). This project focuses on having highest speed and bypassing IP blocks on VPS, and does need kikkia's yt-cipher server for resolving URLs. If you wanna use it, hit --help (serve mode is faster by couple miliseconds). Help command doesn't really help pretty much but I will add docs in future (hopefully soon).
